@@ -25,6 +25,13 @@ An interactive Power BI dashboard that analyzes PhonePe transaction data across 
 - Phonepe-Final-Dataset.xlsx
 - Images/
 - README.md
+## 📷 Dashboard Preview
+
+<img width="1217" height="792" alt="Screenshot 2026-06-25 205816" src="https://github.com/user-attachments/assets/40571a41-25df-4d19-ba43-b2063b15755f" />
+
+
+
+
 
 ## 🎯 Skills Demonstrated
 
