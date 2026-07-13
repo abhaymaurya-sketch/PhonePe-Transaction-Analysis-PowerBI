@@ -29,7 +29,9 @@ An interactive Power BI dashboard that analyzes PhonePe transaction data across 
 
 <img width="1217" height="792" alt="Screenshot 2026-06-25 205816" src="https://github.com/user-attachments/assets/40571a41-25df-4d19-ba43-b2063b15755f" />
 
+<img width="813" height="470" alt="Screenshot 2026-06-25 212424" src="https://github.com/user-attachments/assets/11ce5c43-3ed9-4816-9467-60a441e8d2b6" />
 
+<img width="1157" height="188" alt="Screenshot 2026-06-25 210229" src="https://github.com/user-attachments/assets/dea7233c-a1d6-4753-8e3a-1127289543d4" />
 
 
 
